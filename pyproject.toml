@@ -13,4 +13,10 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project.scripts]
-mcp-godot = "server:main"
+mcp-godot = "godot_mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+include = [
+    "godot_mcp_server.py",
+    "server.py",
+]
